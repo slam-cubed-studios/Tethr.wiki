@@ -140,11 +140,11 @@ Enum value displayed in the inspector, representing the specific behaviour that 
 
 ## Visualisers
 
-* Visual Debugging for [**Detection Values**](https://github.com/slam-cubed-studios/Tethr/wiki/AI/detection-component)
-* Visual Debugging for [**Movement Paths**](https://github.com/slam-cubed-studios/Tethr/wiki/AI/ai-movement-component)
-* Visual Debugging for [**Combat Values**](https://github.com/slam-cubed-studios/Tethr/wiki/AI/combat-component)
-* Visual Debugging for [**AI Spawner Areas**](https://github.com/slam-cubed-studios/Tethr/wiki/AI/ai-spawner-optional)
-* Visual Debugging for [**Ground Alignment**](https://github.com/slam-cubed-studios/Tethr/wiki/AI/ground-alignment-tool)
+* Visual Debugging for [**Detection Values**](https://github.com/slam-cubed-studios/Tethr/wiki/AI/#detection-component)
+* Visual Debugging for [**Movement Paths**](https://github.com/slam-cubed-studios/Tethr/wiki/AI/#ai-movement-component)
+* Visual Debugging for [**Combat Values**](https://github.com/slam-cubed-studios/Tethr/wiki/AI/#combat-component)
+* Visual Debugging for [**AI Spawner Areas**](https://github.com/slam-cubed-studios/Tethr/wiki/AI/#ai-spawner-optional)
+* Visual Debugging for [**Ground Alignment**](https://github.com/slam-cubed-studios/Tethr/wiki/AI/#ground-alignment-tool)
 
 ***
 
