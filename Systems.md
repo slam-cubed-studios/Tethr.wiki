@@ -1,1 +1,1 @@
-Page housing design documents for the systems.
+Page housing design documents for the game's systems.
