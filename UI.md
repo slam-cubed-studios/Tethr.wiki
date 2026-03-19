@@ -1,0 +1,1 @@
+Page housing design documents for the game's UI.
