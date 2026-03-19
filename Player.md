@@ -1,1 +1,1 @@
-Page housing design documents for the player.
+Page housing design documents for the game's player.
