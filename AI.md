@@ -1,1 +1,1 @@
-Page housing design documents for the AI.
+Page housing design documents for the game's AI.
