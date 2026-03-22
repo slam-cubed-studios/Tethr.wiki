@@ -15,7 +15,7 @@
 * Player position? - same as above, no need to save player position on incomplete levels - this solution saves development time and effort, but also 
 decreases the processing costs, time and risk of corrupted data;
 
-#Steam
+# Steam
 ## Achievement Ideas (TBD with team in design meeting):
 * Having played through all the levels we will be able to determine their difficulty level and will be able to come up with a time to beat for some levels
 which could be made into Steam achievements;
