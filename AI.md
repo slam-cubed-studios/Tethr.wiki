@@ -120,7 +120,7 @@ Aimed to help developers when it comes to configuring or placing AI in the level
 
 Automatically adjusts the grounded enemy’s height so it sits correctly on the floor. Since grounded enemies don’t have rigid bodies, they need some way to auto align themselves with the floor to appear as if they are standing on it. This prevents the need for developers to have to manually align enemies with the floor, ensuring consistent floor alignment across the board as well as quicker level design.
 
-This feature could either be implemented as a tool that automatically runs in the editor or as a utility that automatically runs at the beginning of each level. 
+This feature could be implemented as a tool that automatically runs in the editor and/or as a utility that automatically runs at the beginning of each level. 
 
 <p align="center"><img width="311" height="443" alt="GroundAlignmentToolExample" src="https://github.com/user-attachments/assets/0d96139b-a001-4a69-ad34-01e996969c7c" /></p>
 
