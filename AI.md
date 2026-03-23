@@ -163,4 +163,4 @@ Enum value displayed in the inspector, representing the specific behaviour that 
 
 # Future Improvements
 
-Add 2D pathfinding to make the AIs more responsive and complex providing for a much more intense player experience. A good article that describes a high-level overview of how this could be achieved can be found [**here**](https://diesoft.games/2024/08/18/devlog-pathfinding.html).
+Add 2D pathfinding to make the AIs more responsive and complex providing for a much more immersive player experience. A good article that describes a high-level overview of how this could be achieved can be found [**here**](https://diesoft.games/2024/08/18/devlog-pathfinding.html).
