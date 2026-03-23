@@ -67,22 +67,34 @@ Ground-based entities that move along the floor. They are a standard enemy that 
 ### Typical Behaviour
 
 * **Idle** for randomised periods of time.
-* **Patrol** their designated areas using their chosen methods (Point-to-point or Bounds/Ledge Based)
+* **Patrol** their designated areas using their chosen methods (Point-to-point or Bounds/Ledge Based).
 * **Chase** their target when they detect them.
 * **Attack** their target when they get close enough to them.
-* **Die** when they are hit by the player (One hit kill enemies).
+* **Take Damage** when they are hit.
+* **Die** when their health drops to 0.
+
+
+### Notes
+
+Walking enemies will likely be _**one-hit-kill**_ enemies to maintain their obstacle-like role, intended to slow the player down rather than completely halt them in their tracks.
 
 
 ## Flying Enemies
 
-Air-based entities that move through the air, disregarding any collisions in the world other than with their target. They are a unique enemy that will continuously chase the player until destroyed by the player. Their objective is similar to walking enemies in that they put consistent pressure on the player throughout the level, but they do so from any angle.
+Air-based entities that move through the air, disregarding any collisions in the world other than with their target. They are a unique enemy that will continuously chase the player until destroyed by the player. Their objective is similar to walking enemies in that they put consistent pressure on the player throughout the level, but they do so from all angles.
 
 
 ### Typical Behaviour
 
 * **Chase** their target continuously.
 * **Attack** their target when they get close enough to them.
-* **Die** when they are hit by the player (One hit kill enemies).
+* **Take Damage* when they are hit.
+* **Die** when their health drops to 0.
+
+
+### Notes
+
+Flying enemies will likely be _**one-hit-kill**_ enemies to maintain their obstacle-like role, intended to slow the player down rather than completely halt them in their tracks. The difference between them and walking enemies will be that if they do attack their target, they will automatically die as they are intended to be more of a missile-like enemy as opposed to a living one, however the implementation will allow for both types.
 
 ***
 
