@@ -44,12 +44,12 @@ Responsible for detecting the chosen target e.g. (Distance-Based Detection, FOV-
 
 ## AI Movement Component
 
-Responsible for storing data regarding AI movement e.g. (Speed, Movement Type [Walking, Flying], Movement Method [Point Based, Following Target, Bounds/Ledge-Detection Based], Path Debug Visualisation, Movement Related Events). Derives common data/functionality from a base movement component?
+Responsible for AI movement e.g. (Speed, Movement Type [Walking, Flying], Movement Method [Point Based, Following Target, Bounds/Ledge-Detection Based], Path Debug Visualisation, Movement Related Events). Derives common data/functionality from a base movement component?
 
 
 ## Combat Component
 
-Responsible for storing data regarding attacking e.g. (Damage, Attack Range, Attack Cooldown, Attack Range Debug Visualisation, Combat Related Events).
+Responsible for attacking e.g. (Damage, Attack Range, Attack Cooldown, Attack Range Debug Visualisation, Combat Related Events).
 
 ***
 
