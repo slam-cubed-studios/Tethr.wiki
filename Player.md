@@ -1,1 +1,7 @@
-Page housing design documents for the game's player.
+
+
+# Grapple
+
+* **Physics** 
+* **Grapple Firing** - Hitscan, projectile
+* **Targeting** - Precision fire, Auto target (auto aims to the closest surface where aiming)
