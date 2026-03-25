@@ -88,7 +88,7 @@ Air-based entities that move through the air, disregarding any collisions in the
 
 * **Chase** their target continuously.
 * **Attack** their target when they get close enough to them.
-* **Take Damage* when they are hit.
+* **Take Damage** when they are hit.
 * **Die** when their health drops to 0.
 
 
