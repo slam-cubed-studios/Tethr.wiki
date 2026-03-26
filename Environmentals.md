@@ -3,13 +3,13 @@ The environmental interactions determining the players experience throughout the
 
 ## Obstacle Types
 
-### Static - 
+### Static  
 Blocks 
 Walls
 Crates
 
 
-### Dynamic - 
+### Dynamic  
 Water
 Oil
 Lava
