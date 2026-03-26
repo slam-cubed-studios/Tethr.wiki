@@ -7,9 +7,11 @@ The environmental interactions determining the players experience throughout the
 Blocks 
 Walls
 Crates
+###
 
 
 ### Dynamic  
 Water
 Oil
 Lava
+###
