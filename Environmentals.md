@@ -5,13 +5,17 @@ The environmental interactions determining the players experience throughout the
 
 ### Static  
 Blocks 
+
 Walls
+
 Crates
 ###
 
 
 ### Dynamic  
 Water
+
 Oil
+
 Lava
 ###
