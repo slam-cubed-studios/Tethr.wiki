@@ -42,7 +42,7 @@ Responsible for tracking and modifying health values e.g. (Storing MaxHealth & C
 Responsible for detecting the chosen target e.g. (Distance-Based Detection, FOV-Based Detection, Trigger Volume-Based [Box] Detection, Detection Range Debug Visualisation, Detection Related Events).
 
 
-## AI Movement Component
+## Agent Movement Component
 
 Responsible for AI movement e.g. (Speed, Movement Type [Walking, Flying], Movement Method [Point Based, Following Target, Bounds/Ledge-Detection Based], Path Debug Visualisation, Movement Related Events).
 
