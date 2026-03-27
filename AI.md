@@ -102,7 +102,7 @@ Flying enemies will likely be _**one-hit-kill**_ enemies to maintain their obsta
 # Systems
 
 
-## AI Spawner (Optional)
+## Agent Spawner (Optional)
 
 System that handles spawning of AIs in designated areas provided by the developer. Designated areas are visible and adjustable by the developer via the editor and can feature completely unique configurations. Each designated area can have a max AI cap, as well as a list of AI types to randomly choose from, where each AI’s chance of getting chosen can be adjusted. AI configurations will use ScriptableObjects to serve as a centralised way to adjust their values and allow for easier interchangeability with other configurations when needed. This will provide unique gameplay within every level playthrough without the need for more complex features like procedural generation to achieve a similar effect.
 
