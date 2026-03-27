@@ -32,22 +32,22 @@ A list of the behaviours that the AI could/will perform as a result of combined 
 The player and AIs are both characters, so it makes sense that they may share some common data/functionalities. To maintain the Single Responsibility Principle and ensure modularity & extendability, relating data & functionality will be integrated into components. This approach also prevents the creation of a god class holding different types of data together.
 
 
-## Health Component
+## Health Component (Shared)
 
 Responsible for tracking and modifying health values e.g. (Storing MaxHealth & CurrentHealth, Handle Taking Damage, Triggering Death Behaviour, Invincibility Behaviour, Health Related Events).
 
 
-## Detection Component
+## Detection Component (Shared)
 
 Responsible for detecting the chosen target e.g. (Distance-Based Detection, FOV-Based Detection, Trigger Volume-Based [Box] Detection, Detection Range Debug Visualisation, Detection Related Events).
 
 
-## Agent Movement Component
+## Agent Movement Component (Unique)
 
 Responsible for AI movement e.g. (Speed, Movement Type [Walking, Flying], Movement Method [Point Based, Following Target, Bounds/Ledge-Detection Based], Path Debug Visualisation, Movement Related Events).
 
 
-## Combat Component
+## Agent Combat Component (Unique)
 
 Responsible for attacking e.g. (Damage, Attack Range, Attack Cooldown, Attack Range Debug Visualisation, Combat Related Events).
 
