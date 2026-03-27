@@ -44,7 +44,7 @@ Responsible for detecting the chosen target e.g. (Distance-Based Detection, FOV-
 
 ## AI Movement Component
 
-Responsible for AI movement e.g. (Speed, Movement Type [Walking, Flying], Movement Method [Point Based, Following Target, Bounds/Ledge-Detection Based], Path Debug Visualisation, Movement Related Events). Derives common data/functionality from a base movement component?
+Responsible for AI movement e.g. (Speed, Movement Type [Walking, Flying], Movement Method [Point Based, Following Target, Bounds/Ledge-Detection Based], Path Debug Visualisation, Movement Related Events).
 
 
 ## Combat Component
