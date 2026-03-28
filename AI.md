@@ -44,7 +44,7 @@ Responsible for detecting the chosen target e.g. (Distance-Based Detection, FOV-
 
 ## Agent Movement Component (Unique)
 
-Responsible for AI movement e.g. (Speed, Movement Type [Walking, Flying], Movement Method [Point Based, Following Target, Bounds/Ledge-Detection Based], Path Debug Visualisation, Movement Related Events).
+Responsible for AI movement e.g. (Speed, Movement Type [Point Based, Following Target, Bounds/Ledge-Detection Based], Path Debug Visualisation, Movement Related Events).
 
 
 ## Agent Combat Component (Unique)
