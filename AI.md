@@ -37,7 +37,7 @@ The player and AIs are both characters, so it makes sense that they may share so
 Responsible for tracking and modifying health values e.g. (Storing MaxHealth & CurrentHealth, Handle Taking Damage, Triggering Death Behaviour, Invincibility Behaviour, Health Related Events).
 
 
-## Detection Component (Unique)
+## Agent Detection Component (Unique)
 
 Responsible for detecting the chosen target e.g. (Distance-Based Detection, FOV-Based Detection, Trigger Volume-Based [Box] Detection, Detection Range Debug Visualisation, Detection Related Events).
 
