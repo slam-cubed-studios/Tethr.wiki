@@ -27,29 +27,29 @@ A list of the behaviours that the AI could/will perform as a result of combined 
 ***
 
 
-# Shared/Unique Components
+# Shared
 
 The player and AIs are both characters, so it makes sense that they may share some common data/functionalities. To maintain the Single Responsibility Principle and ensure modularity & extendability, relating data & functionality will be integrated into components. This approach also prevents the creation of a god class holding different types of data together.
 
 
-## Health Component (Shared)
+## Health Component
 
-Responsible for tracking and modifying health values e.g. (Storing MaxHealth & CurrentHealth, Handle Taking Damage, Triggering Death Behaviour, Invincibility Behaviour, Health Related Events).
-
-
-## Agent Detection Component (Unique)
-
-Responsible for detecting the chosen target e.g. (Distance-Based Detection, FOV-Based Detection, Trigger Volume-Based [Box] Detection, Detection Range Debug Visualisation, Detection Related Events).
+Responsible for tracking and modifying health values e.g. (Storing MaxHealth & CurrentHealth, Handle Taking Damage, Death Behaviour, Invincibility Behaviour, Health Related Events).
 
 
-## Agent Movement Component (Unique)
+## Detection Component
 
-Responsible for AI movement e.g. (Speed, Movement Type [Point Based, Following Target, Bounds + Ledge-Detection Based], Path Debug Visualisation, Movement Related Events).
+Responsible for detecting a chosen target e.g. (Detection Type [Distance, FieldOfView, TriggerBox], Detection Range Debug Visualisation).
 
 
-## Agent Combat Component (Unique)
+## Movement Component
 
-Responsible for attacking e.g. (Damage, Attack Range, Attack Cooldown, Attack Range Debug Visualisation, Combat Related Events).
+Responsible for non-physics based movement e.g. (Speed, Movement Type [Manual, Waypoint, Roam], Path Debug Visualisation).
+
+
+## Attack Component
+
+Responsible for decisions regarding attacking e.g. (CanAttack, Attack Range, Attack Cooldown, Attack Range Debug Visualisation, Attack Related Events).
 
 ***
 
