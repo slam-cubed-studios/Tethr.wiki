@@ -15,3 +15,11 @@ Pseudo-Code
 <p align="center"><img width="799" height="528" alt="image" src="https://github.com/user-attachments/assets/e269eda0-a7dc-46b8-9150-0016553668a9" /></p>
 
 This is a quick pseudo-code for how the functionality of the hook may be implemented.
+
+Changes: 
+1) 'Start' button name changed to 'Play', which will open the level selector  
+2) Grapple hook will interact with the mouse instead of other buttons.
+
+ # Level Selector
+
+This will be a separate screen accessible by pressing 'Play', which will allow the user to choose any level they have unlocked, allowing for replay or continued progression.
