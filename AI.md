@@ -27,7 +27,7 @@ A list of the behaviours that the AI could/will perform as a result of combined 
 ***
 
 
-# Shared
+# Shared Components
 
 The player and AIs are both characters, so it makes sense that they may share some common data/functionalities. To maintain the Single Responsibility Principle and ensure modularity & extendability, relating data & functionality will be integrated into components. This approach also prevents the creation of a god class holding different types of data together.
 
