@@ -1,3 +1,7 @@
+
+***
+
+
 # Surface Aligner
 
 A utility package intended to be used for easily aligning objects to surfaces both in the editor and at runtime. The utility aims to drastically decrease the time spent on level design, preventing developers from having to manually align every instance of an object to certain surfaces. The utility works for both **2D** and **3D** projects.
@@ -48,3 +52,48 @@ The editor-side of the package already utilises transform extension methods for 
 - **AlignToSurface** (3D) / **AlignToSurface2D** - Attempts to align the transform to the detected surface using the provided values.
 - **GetSurfaceHit** (3D) / **GetSurfaceHit2D** - Attempts to get a valid surface hit via raycasting using the provided values.
 - **AlignToGround** (3D) / **AlignToGround2D** - Helper methods that attempt to align the transform to the ground (downwards) using the provided values.
+
+
+
+***
+
+# Path Visualiser
+
+An editor-only utility package intended to be used for visualising paths. The utility aims to allow for easier path placement during level creation, as well as easier path visualisation during editor play mode. The utility works for both **2D** and **3D** projects and is intended to be used in editor-only contexts such as _**OnDrawGizmos**_ or _**OnDrawGizmosSelected**_.
+
+Within **Tethr** the utility will largely be used to visualise enemy paths, with the potential of also being used to visualise paths of other objects such as moving platforms/traps.
+
+The utility is fully commented, therefore if you are still unsure about anything even after reading the documentation, you can check out the source code to get a deeper insight.
+
+
+## Editor Use
+
+The **Path Visualiser** features custom _**Preferences**_, which you can access via the **Unity Editor** by going to **Edit** > **Preferences** > **Path Visualiser**.
+
+<p align="center"><img width="1101" height="578" alt="Path Visualiser Preferences" src="https://github.com/user-attachments/assets/cf7b4adc-63f7-45bf-a3b4-e3d767dde9ef" /></p>
+
+Here you will be able to customise various editor-side aspects of the utility such as line, disc and label gizmo settings.
+
+
+### Functionalities
+
+The utility comes with two path visualisation methods, make sure you include "**namespace Tethr.PathVisualiser**" at the top of your file to gain access to the visualisation methods:
+
+* **DrawPath** - Draws a path from the provided _**Vector3**_ points using a specific type of path traversal (**Once**, **Loop**, **PingPong**) with the ability to optionally provide previous and target point indices to visualise the currently active line segment (Green by default).
+
+<p align="center">
+<img width="300" height="430" alt="DrawPath Once Visual" src="https://github.com/user-attachments/assets/a9e260ea-6fae-4165-9866-202885f11af7" />
+
+<img width="300" height="430" alt="DrawPath Loop Visual" src="https://github.com/user-attachments/assets/56fa029c-abd8-46ff-a12b-60eb650ec51e" />
+
+<img width="300" height="430" alt="DrawPath PingPong Visual" src="https://github.com/user-attachments/assets/f40fac4f-b106-4e47-955e-cd95b07d8640" />
+</p>
+
+* **DrawTargetLine** - Draws a path from a current position (Marked with **C**) to the targets position (Marked with **T**).
+
+<p align="center"><img width="432" height="360" alt="DrawTargetLine Visual" src="https://github.com/user-attachments/assets/19b81aa9-08a2-4e87-b376-2ca962c5388d" /></p>
+
+
+### Examples
+
+The utility also comes with two example _**MonoBehaviour**_ scripts called **PathVisualisationExample** and **TargetVisualisationExample** that users can add onto objects via the _**Inspector**_ to aid further in their understanding of the utility.
