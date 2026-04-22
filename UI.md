@@ -23,3 +23,7 @@ Changes:
  # Level Selector
 
 This will be a separate screen accessible by pressing 'Play', which will allow the user to choose any level they have unlocked, allowing for replay or continued progression.
+
+<img width="513" height="490" alt="image" src="https://github.com/user-attachments/assets/ff753767-583c-40dd-bb99-90fd8fcdd4bd" />
+
+This is the first iteration of the Level Selector window. The components include a title, the level button with 3 checkmarks (completion trackers e.g. stars), a back button, a next and previous button used to navigate between levels after completion and a tooltip text to let the user know they must complete a level before advancing to the next.
