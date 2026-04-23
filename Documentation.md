@@ -97,3 +97,46 @@ The utility comes with two path visualisation methods, make sure you include "**
 ### Examples
 
 The utility also comes with two example _**MonoBehaviour**_ scripts called **PathVisualisationExample** and **TargetVisualisationExample** that users can add onto objects via the _**Inspector**_ to aid further in their understanding of the utility.
+
+
+
+***
+
+# Detection Visualiser
+
+An editor-only utility package intended to be used for visualising detection areas. The utility aims to allow for easier configuration of detection related settings by actively visualising them in the editor. The utility works for both 2D and 3D projects and is intended to be used in editor-only contexts such as OnDrawGizmos or OnDrawGizmosSelected.
+
+Within Tethr the utility will largely be used to visualise enemy detection areas.
+
+The utility is fully commented, therefore if you are still unsure about anything even after reading the documentation, you can check out the source code to get a deeper insight.
+
+
+## Editor Use
+
+The **Detection Visualiser** features custom _**Preferences**_, which you can access via the **Unity Editor** by going to **Edit** > **Preferences** > **Detection Visualiser**.
+
+<p align="center"><img width="1102" height="566" alt="Detection Visualiser Preferences" src="https://github.com/user-attachments/assets/3a4dc84a-5f6f-4052-b329-e73d0ca00db7" /></p>
+
+Here you will be able to customise various editor-side aspects of the utility such as colour, alpha amount and line thickness.
+
+
+### Functionalities
+
+The utility comes with three types of detection visualisation methods, make sure you include "**namespace Tethr.DetectionVisualiser**" at the top of your file to gain access to the visualisation methods:
+
+* **DrawRange** / **DrawRange2D** - Draws a circular range visualisation in the X-Z plane (Ground Plane) (3D) / X-Y plane (Vertical Plane) (2D) using the provided centre position and radius, with the ability to optionally provide a _isTargetVisible_ bool that changes the colour of visualisation.
+
+<p align="center"><img width="461" height="305" alt="Detection Visualiser Range Visual" src="https://github.com/user-attachments/assets/a0fa8036-b025-48fb-ad4d-2a0a09cd1770" /></p>
+
+* **DrawFieldOfView** / **DrawFieldOfView2D** - Draws a field of view visualisation in the X-Z Plane (Ground Plane) (3D) / X-Y plane (Vertical Plane) (2D) using the provided centre position, angle of view, radius, with the ability to optionally provide a _isTargetVisible_ bool that changes the colour of the visualisation as well as the _rotation_ of the gameObject used to offset the field of view visualisation.
+
+<p align="center"><img width="365" height="314" alt="Detection Visualiser FOV Visual" src="https://github.com/user-attachments/assets/a64f3ea2-1837-408f-9b5a-10b29040aaf7" /></p>
+
+* **DrawBounds** - Draws a bounds visualisation using the provided centre position and size, with the ability to optionally provide a _isTargetVisible_ bool that changes the colour of the visualisation. This method can be used for both 2D & 3D instances.
+
+<p align="center"><img width="301" height="302" alt="Detection Visualiser Bounds Visual" src="https://github.com/user-attachments/assets/f2d62602-aecf-47eb-9292-325bfd460faa" /></p>
+
+
+### Examples
+
+The utility also comes with an example _**MonoBehaviour**_ script called **DetectionVisualisationExample** that users can add onto objects via the _**Inspector**_ to aid further in their understanding of the utility.
