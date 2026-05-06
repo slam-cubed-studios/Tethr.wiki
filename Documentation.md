@@ -124,15 +124,15 @@ Here you will be able to customise various editor-side aspects of the utility su
 
 The utility comes with three types of detection visualisation methods, make sure you include "**namespace Tethr.DetectionVisualiser**" at the top of your file to gain access to the visualisation methods:
 
-* **DrawRange** / **DrawRange2D** - Draws a circular range visualisation in the X-Z plane (Ground Plane) (3D) / X-Y plane (Vertical Plane) (2D) using the provided centre position and radius, with the ability to optionally provide a _isTargetVisible_ bool that changes the colour of visualisation.
+* **DrawRange** / **DrawRange2D** - Draws a spherical range visualisation (3D) / a circular range visualisation in the X-Y plane (Vertical Plane) (2D) using the provided centre position and radius, with the ability to optionally provide a _isTargetDetected_ bool that changes the colour of visualisation.
 
-<p align="center"><img width="461" height="305" alt="Detection Visualiser Range Visual" src="https://github.com/user-attachments/assets/a0fa8036-b025-48fb-ad4d-2a0a09cd1770" /></p>
+<p align="center"><img width="443" height="443" alt="Detection Visualiser Range Visual" src="https://github.com/user-attachments/assets/e356b28b-9e19-4853-9162-e10af97cf6e4" /></p>
 
-* **DrawFieldOfView** / **DrawFieldOfView2D** - Draws a field of view visualisation in the X-Z Plane (Ground Plane) (3D) / X-Y plane (Vertical Plane) (2D) using the provided centre position, angle of view, radius, with the ability to optionally provide a _isTargetVisible_ bool that changes the colour of the visualisation as well as the _rotation_ of the gameObject used to offset the field of view visualisation.
+* **DrawFieldOfView** / **DrawFieldOfView2D** - Draws a field of view visualisation in the X-Z Plane along with a supporting spherical wireframe outline (Ground Plane) (3D) / X-Y plane (Vertical Plane) (2D) using the provided centre position, angle of view, radius, with the ability to optionally provide a _isTargetDetected_ bool that changes the colour of the visualisation as well as the _rotation_ of the gameObject used to offset the field of view visualisation.
 
 <p align="center"><img width="365" height="314" alt="Detection Visualiser FOV Visual" src="https://github.com/user-attachments/assets/a64f3ea2-1837-408f-9b5a-10b29040aaf7" /></p>
 
-* **DrawBounds** - Draws a bounds visualisation using the provided centre position and size, with the ability to optionally provide a _isTargetVisible_ bool that changes the colour of the visualisation. This method can be used for both 2D & 3D instances.
+* **DrawBounds** - Draws a bounds visualisation using the provided centre position and size, with the ability to optionally provide a _isTargetDetected_ bool that changes the colour of the visualisation. This method can be used for both 2D & 3D instances.
 
 <p align="center"><img width="301" height="302" alt="Detection Visualiser Bounds Visual" src="https://github.com/user-attachments/assets/f2d62602-aecf-47eb-9292-325bfd460faa" /></p>
 
