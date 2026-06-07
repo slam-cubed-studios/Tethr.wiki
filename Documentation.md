@@ -15,7 +15,7 @@ The utility is fully commented, therefore if you are still unsure about anything
 
 The **Surface Aligner** features custom _**Project Settings**_, which you can access via the **Unity Editor** by going to **Edit** > **Project Settings** > **Surface Aligner**. 
 
-<p align="center"><img width="1100" height="665" alt="Surface Aligner Project Settings" src="https://github.com/user-attachments/assets/48e7f347-a11f-4a33-a06f-985db499b8c5" /></p>
+<p align="center"><img width="869" height="678" alt="Surface Aligner Project Settings" src="https://github.com/user-attachments/assets/ee41b97b-aed0-48d8-b4f5-c65b534fc175" /></p>
 
 Here you will be able to customise various editor-side aspects of the utility such as the gizmo settings, as well as more importantly the **Surface Checks**, which allow you to define custom alignment rules per prefab, such as the direction you want the alignment check to occur in or what surfaces you want to check for, using a layer mask. 
 
@@ -36,6 +36,10 @@ The **yellow** line in the image tells you how the object will be oriented when 
 - The utility also supports alignment and visualisation for multi object selections.
 
 <p align="center"><img width="390" height="370" alt="Multi Object Selection" src="https://github.com/user-attachments/assets/75cb5abf-1872-4a50-b69b-41a34102b546" /></p>
+
+- Further object preview visualisation is also provided allowing you to see how the object/s will be aligned.
+
+<p align="center"><img width="363" height="277" alt="Object Preview" src="https://github.com/user-attachments/assets/a573804e-f96e-4576-8c65-5c2373873033" /></p>
 
 - To circumvent automatic surface alignment on objects noted inside **Surface Checks**, you can either remove them from the list or move them manually via the **Transform** component.
 
